@@ -30,7 +30,7 @@ The Ulema app caters to madrasahs, providing tools for student management and co
 - **Framework**: Similar to the Admin app, the Ulema app is also built using [Next.js](https://nextjs.org/).
 - **Hosting**: It is hosted on [Vercel](https://vercel.com) and is additionally available on the Apple Store and Windows Store, ensuring wide accessibility.
 - **Backend**: Utilizes [Next.js](https://nextjs.org) on the backend for server-side operations.
-- **Authentication**: [Next Auth](https://next-auth.js.org/) is used for user authentication.
+- **Authentication**: [Clerk(https://Clerk.com/) is used for user authentication.
 - **Database Schema**: The schema is defined using [Prisma](https://prisma.io/), a modern database toolkit and ORM.
 - **Database**: It connects to the database with the identifier "2bah8," storing essential data.
 
@@ -48,6 +48,8 @@ Next.js Documentation: You can find the official documentation for Next.js at ht
 Vercel Documentation: For information about hosting and deploying applications on Vercel, visit https://vercel.com/docs.
 
 Next Auth Documentation: To explore user authentication with Next Auth, check out https://next-auth.js.org/.
+
+Clerk Auth Documentation: To explore user authentication with Next Auth, check out https://clerk.com/.
 
 Knex Documentation: For documentation on Knex, the SQL query builder for Node.js, go to http://knexjs.org/.
 
