@@ -1,40 +1,60 @@
-# Corporations Repo Wiki
+# Islamic Ware Wiki
 
 ## Overview
 
-The Corporations repository is a comprehensive software solution designed to empower corporations and businesses with essential tools for efficient management, data access, and API design. The project comprises two main components, each with a distinct focus. Additionally, it utilizes a set of shared packages that form the foundation of the project.
+Islamic Ware is a comprehensive software solution designed to empower mosques and madrasahs with essential tools for efficient management, prayer time tracking, and course management. The project comprises two main applications, each with a distinct focus. Additionally, several shared packages form the backbone of the project.
 
 ## Tech Stack
 
-### API
+### Admin App
 
-The API component is a vital part of this repository, offering features for data access and interaction. It includes an API documentation tool for intuitive design. Here's an overview of its tech stack:
+The Admin app is a vital component for mosque management. It offers features like prayer time tracking and display management. It also includes a built-in website builder to enhance online presence. Here's an overview of its tech stack:
 
-- **Framework**: The API is built using [.NET](https://dotnet.microsoft.com/) for robust and scalable development.
-- **Hosting**: The API is hosted on [Flo.io](https://flo.io/), ensuring reliability and accessibility.
-- **API Design**: [Swagger](https://swagger.io/) is employed to create a user-friendly and well-documented API.
-- **Authentication**: Utilizes industry-standard authentication methods for secure access.
-- **Database Schema**: The database schema is defined using [Entity Framework](https://docs.microsoft.com/en-us/ef/), a modern database toolkit.
-- **Database**: It connects to the database with a unique identifier, storing critical corporate data.
+- **Framework**: The Admin app is built with [Next.js](https://nextjs.org/) for robust, server-rendered web applications.
+- **Hosting**: The Admin app is hosted on [Vercel](https://vercel.com/), ensuring scalability and reliability.
+- **Backend**: It uses [Next.js](https://nextjs.org/) on the backend to handle server-side logic.
+- **Authentication**: [Next Auth](https://next-auth.js.org/) is employed for user authentication.
+- **Database Schema**: The schema is defined using [Knex](http://knexjs.org/), a SQL query builder for Node.js.
+- **Database**: It connects to the database with the identifier "3dkt5," storing crucial data.
 
-#### Documentation Links
-- API documentation is available using Swagger for intuitive design.
+#### Local Packages Used
+- **UI**: This package offers a library of React components, built with [Tailwind CSS](https://tailwindcss.com/), ensuring consistent and appealing web design.
+- **xDisplays**: This package provides a collection of React components, also built with Tailwind CSS. It is particularly geared towards mosque screens and community displays.
+- **Quikbuilder**: Quikbuilder is another React component library built with Tailwind CSS, aimed at enhancing the website builder's components and sections.
+- **Plugins**: The Plugins package is a versatile library of React components and JavaScript utilities, designed with Tailwind CSS and [Storybook](https://storybook.js.org/). It serves as a platform for developing plugins that can be utilized in various applications and modules within the project.
 
-### Corporate Packages
+### Ulema App
 
-The Corporate Packages are a set of shared libraries and utilities that enhance various aspects of the project. These packages can be utilized across applications and modules within the repository.
+The Ulema app caters to madrasahs, providing tools for student management and course uploads. Here's an overview of its tech stack:
 
-- **Data Access**: This package offers a set of libraries and tools to streamline data access and manipulation, improving efficiency and reliability.
-- **Utilities**: The Utilities package provides a collection of useful utilities and helper functions to simplify development tasks and increase productivity.
+- **Framework**: Similar to the Admin app, the Ulema app is also built using [Next.js](https://nextjs.org/).
+- **Hosting**: It is hosted on [Vercel](https://vercel.com) and is additionally available on the Apple Store and Windows Store, ensuring wide accessibility.
+- **Backend**: Utilizes [Next.js](https://nextjs.org) on the backend for server-side operations.
+- **Authentication**: [Clerk(https://Clerk.com/) is used for user authentication.
+- **Database Schema**: The schema is defined using [Prisma](https://prisma.io/), a modern database toolkit and ORM.
+- **Database**: It connects to the database with the identifier "2bah8," storing essential data.
+
+#### Local Packages Used
+- **Plugins**: Just like in the Admin app, the Ulema app also utilizes the Plugins package for enhanced functionality.
 
 ## Additional Notes
 
-For more information on the technologies used in this repository and their documentation, please refer to the following links:
+This uses pnpm and turborepo 
 
-- [.NET Documentation](https://dotnet.microsoft.com/): Explore the official documentation for .NET for building scalable applications.
-- [Flo.io Hosting](https://flo.io/): Find information about hosting and deploying applications on Flo.io.
-- [Swagger Documentation](https://swagger.io/): Learn about API design using Swagger for intuitive documentation.
-- [Entity Framework Documentation](https://docs.microsoft.com/en-us/ef/): Access documentation on Entity Framework for database operations.
-- [Authentication Best Practices](#): Ensure secure and industry-standard authentication for your corporate API.
+Documentation of techonolgy used
 
-This repository aims to provide corporations with powerful tools for efficient data management and secure API access. It streamlines business operations and enhances productivity.
+Next.js Documentation: You can find the official documentation for Next.js at https://nextjs.org/docs.
+
+Vercel Documentation: For information about hosting and deploying applications on Vercel, visit https://vercel.com/docs.
+
+Next Auth Documentation: To explore user authentication with Next Auth, check out https://next-auth.js.org/.
+
+Clerk Auth Documentation: To explore user authentication with Next Auth, check out https://clerk.com/.
+
+Knex Documentation: For documentation on Knex, the SQL query builder for Node.js, go to http://knexjs.org/.
+
+Tailwind CSS Documentation: You can find documentation for Tailwind CSS at https://tailwindcss.com/docs.
+
+Prisma Documentation: To learn more about Prisma, the modern database toolkit and ORM, visit https://prisma.io/docs.
+
+Storybook Documentation: If you're interested in Storybook for developing UI components, check out https://storybook.js.org/docs.
